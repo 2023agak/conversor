@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor & Pizarrón</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- =========================
+             SECCIÓN 1: CONVERSOR
+        ========================== -->
+        <section class="converter-section">
+
+            <h1>Conversor de moneda</h1>
+
+            <input 
+                type="text" 
+                id="nombreNota" 
+                class="input-name"
+                placeholder="Nombre de la notita"
+            >
+
+            <div class="money-input">
+                <input 
+                    type="number" 
+                    id="pesos" 
+                    placeholder="20000"
+                    min="0"
+                >
+
+                <span>$</span>
+            </div>
+
+            <button id="convertirBtn" class="convert-button">
+                CONVERTIR
+            </button>
+
+            <div class="results">
+
+                <div class="result-card">
+                    <span class="currency">US$</span>
+                    <strong id="dolares">0.00</strong>
+                </div>
+
+                <div class="result-card">
+                    <span class="currency">€</span>
+                    <strong id="euros">0.00</strong>
+                </div>
+
+            </div>
+
+            <p class="rate-info">
+                Las cotizaciones utilizadas se pueden modificar desde el código.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             SECCIÓN 2: PIZARRÓN
+        ========================== -->
+        <section class="board-section">
+
+            <div class="board-header">
+                <h2>MI PIZARRÓN</h2>
+
+                <button id="agregarNotaBtn" class="add-button">
+                    + AGREGAR NOTA
+                </button>
+            </div>
+
+
+            <div id="notesContainer" class="notes-container">
+
+                <!-- Las notas aparecen acá -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         VENTANA PARA NUEVA NOTA
+    ========================== -->
+
+    <div id="modal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <button id="cerrarModal" class="close">
+                ×
+            </button>
+
+            <h2>Nueva nota</h2>
+
+            <input
+                type="text"
+                id="tituloNota"
+                placeholder="Título de la nota"
+            >
+
+            <textarea
+                id="textoNota"
+                placeholder="Escribí tu anotación..."
+                rows="5"
+            ></textarea>
+
+            <button id="guardarNota" class="save-button">
+                AGREGAR NOTA
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
